@@ -1,6 +1,10 @@
 ﻿namespace Project1.Components
 {
-    internal partial class SuccessComponent : Component
+    internal class SuccessComponentState
+    {
+    }
+
+    internal partial class SuccessComponent : Component<SuccessComponentState>
     {
         public override VisualNode Render()
             => Border(

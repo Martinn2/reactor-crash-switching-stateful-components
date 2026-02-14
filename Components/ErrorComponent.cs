@@ -1,6 +1,10 @@
 ﻿namespace Project1.Components
 {
-    internal partial class ErrorComponent : Component
+    internal class ErrorComponentState
+    {
+    }
+
+    internal partial class ErrorComponent : Component<ErrorComponentState>
     {
         public override VisualNode Render()
             => Border(
